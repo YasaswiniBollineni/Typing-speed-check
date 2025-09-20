@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+.card-container {
+    background-color: #f2ebfe;
+    margin: 20px;
+    border-radius: 15px;
+    border: 2px solid #9aa5b1;
+    padding: 20px;
+}
+
+.main-bg-container {
+    background-color: #dac0ff;
+    min-height: 100vh;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.bg-heading {
+    font-family: "Roboto", sans-serif;
+    font-size: 38px;
+    color: #690cb0;
+    font-weight: bold;
+    padding: 20px;
+    text-align: center;
+}
+
+.bg-dis {
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    text-align: center;
+}
+
+.card-dis {
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.submit-button {
+    background-color: #690cb0;
+    color: white;
+}
+
+.reset-button {
+    background-color: white;
+    font-weight: bold;
+    color: #690cb0;
+    border: 1px solid #690cb0;
+}
+
+.image-el {
+    height: 60px;
+    width: 60px;
+}
+
+.span-span {
+    font-size: 35px;
+}
+
+.color-success {
+    color: green;
+    font-weight: bold;
+}
+
+.color-error {
+    color: red;
+    font-weight: bold;
+}
